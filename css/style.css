@@ -1,0 +1,15 @@
+header{display: flex; 
+ height: 100px;
+justify-content: space-around;
+align-items: center;
+text-align: center;
+margin: 0px}
+main{width: 500px;
+justify-self: center;
+align-items: center;
+padding: 100px;
+text-align: center;
+margin-right: 50%;}
+footer{font-size: 100%;
+list-style: none;
+text-align: center;}
